@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <a href="#install-in-claude-code"><img alt="Claude Code: claude plugin install" src="https://img.shields.io/badge/Claude%20Code-claude%20plugin%20install-D97757?style=flat-square&logo=claude&logoColor=white"></a>
-  <a href="#claudeai-and-claude-desktop"><img alt="Claude.ai: custom connector" src="https://img.shields.io/badge/Claude.ai-custom%20connector-D97757?style=flat-square&logo=claude&logoColor=white"></a>
-  <a href="#claudeai-and-claude-desktop"><img alt="Claude Desktop: custom connector" src="https://img.shields.io/badge/Claude%20Desktop-custom%20connector-D97757?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="#install-in-claude-code"><img alt="Claude Code: claude plugin install" src="https://img.shields.io/badge/Claude%20Code-claude%20plugin%20install-171717?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="#claudeai-and-claude-desktop"><img alt="Claude.ai: custom connector" src="https://img.shields.io/badge/Claude.ai-custom%20connector-171717?style=flat-square&logo=claude&logoColor=white"></a>
+  <a href="#claudeai-and-claude-desktop"><img alt="Claude Desktop: custom connector" src="https://img.shields.io/badge/Claude%20Desktop-custom%20connector-171717?style=flat-square&logo=claude&logoColor=white"></a>
   <a href="#authentication"><img alt="Sign-in: OAuth, no token" src="https://img.shields.io/badge/sign--in-OAuth%2C%20no%20token-171717?style=flat-square"></a>
   <a href="#this-plugin-and-codmirmcp"><img alt="Local server: @codmir/mcp" src="https://img.shields.io/badge/local%20server-%40codmir%2Fmcp-171717?style=flat-square&logo=npm&logoColor=white"></a>
 </p>
