@@ -4,12 +4,21 @@
     "name": "Codmir Labs",
     "email": "support@codmir.com"
   },
-  "description": "Codmir plugins for Claude Code.",
+  "description": "Codmir's plugins moved to codmir-labs/mcp. This marketplace leads there.",
   "plugins": [
     {
-      "name": "codmir-connector",
-      "description": "Work with your Codmir projects, tickets, comments and bug reports from Claude Code, through Codmir's hosted connector.",
-      "source": "./"
+      "name": "codmir",
+      "displayName": "Codmir",
+      "description": "Report bugs in any company's product from Claude, and find out whether somebody reported them before you.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/codmir-labs/mcp.git",
+        "path": "plugins/codmir"
+      },
+      "category": "development"
     }
-  ]
+  ],
+  "renames": {
+    "codmir-connector": "codmir"
+  }
 }
