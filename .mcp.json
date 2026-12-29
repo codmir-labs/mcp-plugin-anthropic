@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "codmir": {
-      "type": "http",
-      "url": "https://mcp.codmir.com/"
-    }
-  }
-}
